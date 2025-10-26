@@ -9,7 +9,7 @@
 # 주요 인덱스
 
 
-## 자료구조
+## [자료구조](https://github.com/YooByWk/YooByWk.github.io/wiki/%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0)
 
 #### [스택](https://github.com/YooByWk/YooByWk.github.io/wiki/%EC%8A%A4%ED%83%9D(Stack))
 
