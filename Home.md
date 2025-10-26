@@ -7,4 +7,7 @@
 
 # 주요 인덱스
 
-추가 예정입니다.
+
+## 자료구조
+
+### [스택](https://github.com/YooByWk/YooByWk.github.io/wiki/%EC%8A%A4%ED%83%9D(Stack)
