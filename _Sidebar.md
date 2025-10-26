@@ -1,4 +1,4 @@
-<h1>
+<h1><a href="https://github.com/YooByWk/YooByWk.github.io/wiki">메인</a></h1>
 
 <h1> CS </h1>
 <details>
