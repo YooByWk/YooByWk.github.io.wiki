@@ -10,4 +10,4 @@
 
 ## 자료구조
 
-### [스택](https://github.com/YooByWk/YooByWk.github.io/wiki/%EC%8A%A4%ED%83%9D(Stack)
+### [스택](https://github.com/YooByWk/YooByWk.github.io/wiki/%EC%8A%A4%ED%83%9D(Stack))
