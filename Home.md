@@ -12,3 +12,16 @@
 ## 자료구조
 
 ### [스택](https://github.com/YooByWk/YooByWk.github.io/wiki/%EC%8A%A4%ED%83%9D(Stack))
+
+
+## 프론트엔드
+
+## 백엔드
+
+### NodeJS
+
+#### [NestJS Request Lifecycle](https://github.com/YooByWk/YooByWk.github.io/wiki/NestJS-%EC%9A%94%EC%B2%AD-%EC%83%9D%EB%AA%85%EC%A3%BC%EA%B8%B0-(Request-Lifecycle))
+
+
+***
+***
