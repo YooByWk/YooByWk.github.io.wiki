@@ -1,4 +1,4 @@
-Updated : 2025-10-26:21:26
+Updated : 2025-10-27:23:23
 # [자료구조](https://github.com/YooByWk/YooByWk.github.io/wiki/%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0)
 
 - [x] [스택](https://github.com/YooByWk/YooByWk.github.io/wiki/%EC%8A%A4%ED%83%9D(Stack)) : **2025-10-26 @YooByWk**
