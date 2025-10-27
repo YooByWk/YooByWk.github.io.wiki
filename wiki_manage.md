@@ -10,7 +10,7 @@ Updated : 2025-10-26:21:26
 
 # 개념 및 패러다임
 
-- [x] [함수형 프로그래밍]()
+- [x] [함수형 프로그래밍](https://github.com/YooByWk/YooByWk.github.io/wiki/%ED%95%A8%EC%88%98%ED%98%95-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D-(Functional-Programming,-FP)) **2025-10-27 @YooByWk**
 
 ***
 # 프론트엔드
