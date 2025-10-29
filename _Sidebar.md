@@ -5,6 +5,7 @@
 <ul>
   <li><a href= "https://github.com/YooByWk/YooByWk.github.io/wiki/%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0">자료구조</a></li>
   <li><a href="https://github.com/YooByWk/YooByWk.github.io/wiki/%EC%8A%A4%ED%83%9D(Stack)">스택</a></li>
+  <li><a href="https://github.com/YooByWk/YooByWk.github.io/wiki/%ED%81%90-(Queue)">큐</a></li>
 </ul>
 </details>
 
