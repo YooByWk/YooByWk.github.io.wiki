@@ -84,3 +84,4 @@ CPU 집약적 연산에 빠르다.
 # 연관 링크 
 
 [MDN - 웹 어셈블리](https://developer.mozilla.org/ko/docs/WebAssembly)
+[삼성 테크 블로그 - 웹 어셈블리](https://techblog.samsung.com/blog/article/19)
