@@ -31,6 +31,8 @@
 
 ## [디자인 패턴]
 
+## [웹 어셈블리](https://github.com/YooByWk/YooByWk.github.io/wiki/%EC%9B%B9-%EC%96%B4%EC%85%88%EB%B8%94%EB%A6%AC(WebAssembly))
+
 ***
 # 프론트엔드
 
