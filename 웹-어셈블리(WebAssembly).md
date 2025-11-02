@@ -79,3 +79,8 @@ CPU 집약적 연산에 빠르다.
 - JS-WASM 호출 비용 고려 : 호출 횟수는 최소화되어야 한다. (상호간 호출 비용이 비쌈)
 - 디버깅 복잡성 : 바이너리 코드이므로 디버깅이 쉽지 않다
 - DOM 접근 불가 : JS를 통해 여전히 DOM 에 값을 넣어주거나, 활용해야 한다
+
+
+# 연관 링크 
+
+[MDN - 웹 어셈블리](https://developer.mozilla.org/ko/docs/WebAssembly)
