@@ -63,7 +63,7 @@
 
 ***
 # [블록체인]()
-## [Solidity]()
+## [Solidity](https://github.com/YooByWk/YooByWk.github.io/wiki/Solidity)
 ### [ERC-20]()
 
 
