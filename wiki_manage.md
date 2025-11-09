@@ -12,8 +12,8 @@ Updated : 2025-11-02:09:11
 
 - [x] [함수형 프로그래밍](https://github.com/YooByWk/YooByWk.github.io/wiki/%ED%95%A8%EC%88%98%ED%98%95-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D-(Functional-Programming,-FP)) **2025-10-27 @YooByWk**
 - [x] [객체지향 프로그래밍](https://github.com/YooByWk/YooByWk.github.io/wiki/%EA%B0%9D%EC%B2%B4-%EC%A7%80%ED%96%A5-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D(Object%E2%80%90Oriented-Programming,-OOP)) **2025-10-28 @YooByWk**
-***
 - [x] [웹 어셈블리](https://github.com/YooByWk/YooByWk.github.io/wiki/%EC%9B%B9-%EC%96%B4%EC%85%88%EB%B8%94%EB%A6%AC(WebAssembly)) **2025-11-02 YooByWk**
+
 # 프론트엔드
 
 - [ ] [React]()
@@ -24,10 +24,11 @@ Updated : 2025-11-02:09:11
 # 백엔드
 
 - [x] [NodeJS](https://github.com/YooByWk/YooByWk.github.io/wiki/Node.js) : **2025-10-26 @YooByWk**
-
-- [ ] [NestJS]()
 - [x] [NestJS Request Lifecycle](https://github.com/YooByWk/YooByWk.github.io/wiki/NestJS-%EC%9A%94%EC%B2%AD-%EC%83%9D%EB%AA%85%EC%A3%BC%EA%B8%B0-(Request-Lifecycle)) : **2025-10-26 @YooByWk**
 
+- [x] [NestJS](https://github.com/YooByWk/YooByWk.github.io/wiki/NestJS) **2025-11-09 @YooByWK**
+- [x] [MongoDB](https://github.com/YooByWk/YooByWk.github.io/wiki/MongoDB) **2025-11-09 @YooByWK**
+- [x] [Mongoose](https://github.com/YooByWk/YooByWk.github.io/wiki/Mongoose) **2025-11-09 @YooByWK**
 
 ***
 - [ ] [블록체인]()
