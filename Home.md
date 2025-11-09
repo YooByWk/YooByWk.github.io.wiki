@@ -11,6 +11,7 @@
 ***
 # 주요 인덱스
 
+***
 
 # [자료구조](https://github.com/YooByWk/YooByWk.github.io/wiki/%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0)
 
@@ -27,11 +28,8 @@
 
 ## [객체 지향 프로그래밍](https://github.com/YooByWk/YooByWk.github.io/wiki/%EA%B0%9D%EC%B2%B4-%EC%A7%80%ED%96%A5-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D(Object%E2%80%90Oriented-Programming,-OOP))
 
-## [테스트 주도 개발]
-
----
-
-## [디자인 패턴]
+## [테스트 주도 개발]()
+## [디자인 패턴]()
 
 ## [웹 어셈블리](https://github.com/YooByWk/YooByWk.github.io/wiki/%EC%9B%B9-%EC%96%B4%EC%85%88%EB%B8%94%EB%A6%AC(WebAssembly))
 
