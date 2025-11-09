@@ -48,7 +48,9 @@
 <!-- 블록체인 -->
 <details>
   <summary>블록체인 & Web3</summary>
-  <li><a href="https://github.com/YooByWk/YooByWk.github.io/wiki/Solidity">Solidity</a></li>
+  <ul>
+    <li><a href="https://github.com/YooByWk/YooByWk.github.io/wiki/Solidity">Solidity</a></li>
+  </ul>
 </details>
 
 <details>
